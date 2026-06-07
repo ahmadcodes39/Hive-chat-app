@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+
+html,
+body,
+#root {
+    height: 100%;
+}
+
+body{
+    background-color: rgb(43, 42, 42);
+    color: white;
+    overflow: hidden;
+}
